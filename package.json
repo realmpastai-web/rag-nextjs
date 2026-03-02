@@ -1,0 +1,29 @@
+{
+  "name": "rag-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "latest",
+    "@pinecone-database/pinecone": "latest",
+    "ai": "latest",
+    "cheerio": "latest",
+    "next": "15.x",
+    "openai": "latest",
+    "pdf-parse": "latest",
+    "react": "19.x",
+    "react-dom": "19.x"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/pdf-parse": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}
